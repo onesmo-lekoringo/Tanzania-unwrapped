@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import emailjs from "@emailjs/browser";
 import { useLocation, Link } from "react-router-dom";
 import SectionHeader from "@/components/SectionHeader";
 import { 
@@ -94,9 +93,9 @@ const PlanTrip = () => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    const templateParams = {
-      from_name: selections.name,
-      from_email: selections.email,
+    const payload = {
+      name: selections.name,
+      email: selections.email,
       interests: selections.interests.join(", "),
       group: selections.group,
       travelerCount: selections.travelerCount,
@@ -107,12 +106,18 @@ const PlanTrip = () => {
     };
 
     try {
-      await emailjs.send(
-        "service_8zhhd1q",
-        "template_rsa7bf5",
-        templateParams,
-        "9s4rowOloH_MO_slB"
-      );
+      const response = await fetch("/contact.php", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(payload),
+      });
+
+      if (!response.ok) {
+        throw new Error("Failed to send proposal");
+      }
+
       toast.success("Asante! Your enquiry has been sent to our experts.");
       setSelections({
         interests: [],
@@ -127,7 +132,7 @@ const PlanTrip = () => {
       });
       setStep(1);
     } catch (error) {
-      console.error("EmailJS Error:", error);
+      console.error("Submission Error:", error);
       toast.error("Oops! Something went wrong. Please try again later.");
     } finally {
       setIsSubmitting(false);

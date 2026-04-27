@@ -1,5 +1,4 @@
 import { useState } from "react";
-import emailjs from "@emailjs/browser";
 import SectionHeader from "@/components/SectionHeader";
 import { Mail, Phone, MapPin, Globe, Send, HelpCircle } from "lucide-react";
 import { toast } from "sonner";
@@ -41,23 +40,23 @@ const Contact = () => {
     e.preventDefault();
     setSending(true);
 
-    const templateParams = {
-      from_name: formData.name,
-      from_email: formData.email,
-      message: formData.message,
-    };
-
     try {
-      await emailjs.send(
-        "service_8zhhd1q",
-        "template_cr1z985",
-        templateParams,
-        "9s4rowOloH_MO_slB"
-      );
+      const response = await fetch("/contact.php", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      if (!response.ok) {
+        throw new Error("Failed to send message");
+      }
+
       toast.success("Asante sana! We'll be in touch within 24 hours.");
       setFormData({ name: "", email: "", message: "" });
     } catch (error) {
-      console.error("EmailJS Error:", error);
+      console.error("Contact Error:", error);
       toast.error("Oops! Something went wrong. Please try again later.");
     } finally {
       setSending(false);

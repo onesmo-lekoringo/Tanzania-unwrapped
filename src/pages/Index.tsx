@@ -25,7 +25,7 @@ const Index = () => {
           alt="Tanzania Unwrapped Safari Experience" 
           className="absolute inset-0 w-full h-full object-cover" 
           loading="eager"
-          fetchPriority="high"
+          fetchpriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-ink/40 via-ink/20 to-ink/80" />
         <div className="relative h-full container flex flex-col justify-end pb-20 md:pb-28 text-cream">
