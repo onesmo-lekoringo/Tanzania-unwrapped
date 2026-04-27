@@ -106,7 +106,7 @@ const PlanTrip = () => {
     };
 
     try {
-      const response = await fetch("/contact.php", {
+      const response = await fetch("/contact_form.php", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
