@@ -17,7 +17,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $email_content = "--- TRIP DESIGN PROPOSAL ---\n\n";
         $email_content .= "Name: $name\n";
         $email_content .= "Email: $email\n";
-        $email_content .= "Interests: " . ($data["interests"] ?? "N/A") . "\n";
+        if (!empty($data["packageTitle"])) {
+            $email_content .= "Selected Package: " . $data["packageTitle"] . "\n";
+        }
+        $email_content .= "What draws them to Tanzania: " . ($data["interests"] ?? "N/A") . "\n";
         $email_content .= "Group Type: " . ($data["group"] ?? "N/A") . "\n";
         $email_content .= "Travelers: " . ($data["travelerCount"] ?? "1") . "\n";
         $email_content .= "Duration: " . ($data["duration"] ?? "N/A") . "\n";

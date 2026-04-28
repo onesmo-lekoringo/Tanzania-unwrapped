@@ -96,13 +96,22 @@ const PlanTrip = () => {
     const payload = {
       name: selections.name,
       email: selections.email,
-      interests: selections.interests.join(", "),
+      interests: selections.interests.map(i => {
+        const labels: Record<string, string> = {
+          safari: "Wildlife Safari",
+          kili: "Kilimanjaro Trek",
+          zanzibar: "Zanzibar Beaches",
+          culture: "Cultural Immersion"
+        };
+        return labels[i] || i;
+      }).join(", "),
       group: selections.group,
       travelerCount: selections.travelerCount,
       duration: selections.duration,
       comfort: selections.comfort,
       budget: selections.budget,
       notes: selections.notes,
+      packageTitle: isPackageMode && packageData ? packageData.title : "",
     };
 
     try {
