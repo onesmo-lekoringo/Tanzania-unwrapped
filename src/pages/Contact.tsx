@@ -1,6 +1,7 @@
 import { useState } from "react";
 import SectionHeader from "@/components/SectionHeader";
-import { Mail, Phone, MapPin, Globe, Send, HelpCircle } from "lucide-react";
+import { Mail, Phone, MapPin, Globe, Send, HelpCircle, ShieldCheck } from "lucide-react";
+import { Link } from "react-router-dom";
 import { toast } from "sonner";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { ScrollReveal } from "@/components/ScrollReveal";
@@ -120,6 +121,10 @@ const Contact = () => {
                   <button disabled={sending} className="w-full md:w-auto inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-accent text-accent-foreground font-bold hover:bg-accent/90 transition-all shadow-lg hover:shadow-accent/20 disabled:opacity-60">
                     {sending ? "Sending…" : (<>Send message <Send className="h-4 w-4" /></>)}
                   </button>
+                  <p className="mt-4 text-[11px] text-muted-foreground flex items-center gap-1.5 justify-center md:justify-start">
+                    <ShieldCheck className="h-3 w-3 text-emerald-500" />
+                    We value your privacy. Read our <Link to="/privacy" className="text-accent hover:underline">Privacy Policy</Link>.
+                  </p>
                 </div>
               </form>
             </div>

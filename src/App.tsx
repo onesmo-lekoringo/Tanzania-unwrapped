@@ -14,6 +14,8 @@ import BlogPost from "./pages/BlogPost.tsx";
 import PlanTrip from "./pages/PlanTrip.tsx";
 import About from "./pages/About.tsx";
 import Contact from "./pages/Contact.tsx";
+import Privacy from "./pages/Privacy.tsx";
+import Terms from "./pages/Terms.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import ScrollToTop from "./components/ScrollToTop.tsx";
 
@@ -38,6 +40,8 @@ const App = () => (
             <Route path="/plan" element={<PlanTrip />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/privacy" element={<Privacy />} />
+            <Route path="/terms" element={<Terms />} />
           </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>

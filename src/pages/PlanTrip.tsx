@@ -497,10 +497,12 @@ const PlanTrip = () => {
           </div>
         </ScrollReveal>
 
-        <p className="mt-12 text-center text-muted-foreground text-sm flex items-center justify-center gap-2">
+        <div className="mt-12 text-center text-muted-foreground text-sm space-y-2">
+          <p className="flex items-center justify-center gap-2">
             <ShieldCheck className="h-4 w-4 text-emerald-500" />
-            End-to-end encrypted
-        </p>
+            Your data is secure. View our <Link to="/privacy" className="text-accent hover:underline">Privacy Policy</Link>.
+          </p>
+        </div>
       </div>
     </div>
   );

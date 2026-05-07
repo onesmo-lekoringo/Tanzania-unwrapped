@@ -227,7 +227,7 @@ const Index = () => {
           <div>
             <SectionHeader
               eyebrow="Signature experience"
-              title="The wild rhythm of the ranch."
+              title="Beyond safari. Into the ranch."
               description="Step into the untamed interior of Tanzania's countryside at Oluway Farms. Walk alongside local herders, experience authentic pastoral traditions, and savor a farm to table feast cooked over an open flame. This is where the quiet of the land speaks louder than words."
             />
             <Link to="/packages/oluway-farms-day-trip" className="mt-8 inline-flex items-center gap-2 text-accent font-semibold uppercase tracking-wider text-sm group">

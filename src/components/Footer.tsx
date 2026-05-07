@@ -86,6 +86,10 @@ const Footer = () => {
 
         <div className="mt-16 pt-8 border-t border-cream/15 flex flex-col md:flex-row justify-between gap-4 text-sm text-cream/60">
           <p>© {new Date().getFullYear()} Tanzania Unwrapped. All rights reserved.</p>
+          <div className="flex gap-6">
+            <Link to="/privacy" className="hover:text-accent transition-colors">Privacy Policy</Link>
+            <Link to="/terms" className="hover:text-accent transition-colors">Terms & Conditions</Link>
+          </div>
         </div>
       </div>
     </footer>
