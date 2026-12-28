@@ -6,83 +6,85 @@
 
 @layer base {
   :root {
-    /* Brand palette pulled from the business card */
-    --background: 48 38% 95%;          /* warm cream */
-    --foreground: 30 25% 12%;          /* deep coffee */
+    /* Brand palette sampled from public/logo.png
+       Gold: #AF8D58 (37 35% 52%) | Charcoal: #584F4F (0 5% 33%)
+       Sand: #EBE6CD (50 43% 86%) | Cream: #F7F1D8 (48 66% 91%) */
+    --background: 48 66% 93%;          /* soft logo cream */
+    --foreground: 0 5% 24%;            /* deep logo charcoal */
 
-    --card: 48 38% 97%;
-    --card-foreground: 30 25% 12%;
+    --card: 48 66% 96%;
+    --card-foreground: 0 5% 24%;
 
-    --popover: 48 38% 97%;
-    --popover-foreground: 30 25% 12%;
+    --popover: 48 66% 96%;
+    --popover-foreground: 0 5% 24%;
 
-    --primary: 30 35% 18%;             /* dark earth brown */
-    --primary-foreground: 48 38% 95%;
+    --primary: 0 5% 33%;               /* logo warm charcoal (#584F4F) */
+    --primary-foreground: 48 66% 91%;  /* logo soft cream (#F7F1D8) */
 
-    --secondary: 36 45% 50%;           /* warm tan/gold */
-    --secondary-foreground: 30 35% 12%;
+    --secondary: 50 43% 86%;           /* logo warm sand (#EBE6CD) */
+    --secondary-foreground: 0 5% 24%;
 
-    --muted: 40 25% 88%;
-    --muted-foreground: 30 15% 35%;
+    --muted: 50 43% 86%;               /* logo warm sand (#EBE6CD) */
+    --muted-foreground: 0 5% 40%;
 
-    --accent: 28 75% 48%;              /* sunset orange */
-    --accent-foreground: 48 38% 97%;
+    --accent: 37 35% 52%;              /* logo ochre gold (#AF8D58) */
+    --accent-foreground: 0 5% 15%;     /* crisp dark charcoal on gold */
 
     --destructive: 0 70% 45%;
-    --destructive-foreground: 48 38% 97%;
+    --destructive-foreground: 48 66% 96%;
 
-    --border: 36 25% 80%;
-    --input: 36 25% 80%;
-    --ring: 30 35% 18%;
+    --border: 48 32% 78%;
+    --input: 48 32% 78%;
+    --ring: 37 35% 52%;
 
     --radius: 0.75rem;
 
     /* Custom semantic tokens */
-    --gold: 36 55% 55%;
-    --gold-deep: 32 50% 38%;
-    --savanna: 38 60% 70%;
-    --ink: 30 30% 10%;
-    --cream: 48 50% 96%;
+    --gold: 37 35% 52%;                /* #AF8D58 */
+    --gold-deep: 37 38% 40%;
+    --savanna: 50 43% 86%;             /* #EBE6CD */
+    --ink: 0 5% 18%;                   /* deep charcoal for hero overlays */
+    --cream: 48 66% 91%;               /* #F7F1D8 */
 
-    --gradient-hero: linear-gradient(180deg, hsl(30 30% 10% / 0) 40%, hsl(30 30% 8% / 0.85) 100%);
-    --gradient-warm: linear-gradient(135deg, hsl(28 75% 48%) 0%, hsl(36 55% 55%) 100%);
-    --gradient-earth: linear-gradient(180deg, hsl(48 38% 95%) 0%, hsl(40 35% 88%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(0 5% 18% / 0) 40%, hsl(0 5% 12% / 0.85) 100%);
+    --gradient-warm: linear-gradient(135deg, hsl(37 38% 44%) 0%, hsl(37 35% 52%) 100%);
+    --gradient-earth: linear-gradient(180deg, hsl(48 66% 91%) 0%, hsl(50 43% 86%) 100%);
 
-    --shadow-elegant: 0 20px 60px -20px hsl(30 35% 18% / 0.25);
-    --shadow-card: 0 8px 30px -10px hsl(30 35% 18% / 0.18);
+    --shadow-elegant: 0 20px 60px -20px hsl(0 5% 24% / 0.22);
+    --shadow-card: 0 8px 30px -10px hsl(0 5% 24% / 0.14);
 
     --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 
-    --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 48 66% 95%;
+    --sidebar-foreground: 0 5% 24%;
+    --sidebar-primary: 0 5% 33%;
+    --sidebar-primary-foreground: 48 66% 91%;
+    --sidebar-accent: 50 43% 86%;
+    --sidebar-accent-foreground: 0 5% 24%;
+    --sidebar-border: 48 32% 78%;
+    --sidebar-ring: 37 35% 52%;
   }
 
   .dark {
-    --background: 30 25% 8%;
-    --foreground: 48 38% 95%;
-    --card: 30 25% 10%;
-    --card-foreground: 48 38% 95%;
-    --popover: 30 25% 10%;
-    --popover-foreground: 48 38% 95%;
-    --primary: 48 38% 95%;
-    --primary-foreground: 30 35% 12%;
-    --secondary: 36 45% 35%;
-    --secondary-foreground: 48 38% 95%;
-    --muted: 30 15% 18%;
-    --muted-foreground: 40 20% 70%;
-    --accent: 28 75% 48%;
-    --accent-foreground: 48 38% 95%;
+    --background: 0 5% 12%;
+    --foreground: 48 66% 91%;
+    --card: 0 5% 15%;
+    --card-foreground: 48 66% 91%;
+    --popover: 0 5% 15%;
+    --popover-foreground: 48 66% 91%;
+    --primary: 48 66% 91%;
+    --primary-foreground: 0 5% 15%;
+    --secondary: 0 5% 22%;
+    --secondary-foreground: 48 66% 91%;
+    --muted: 0 5% 20%;
+    --muted-foreground: 50 20% 72%;
+    --accent: 37 35% 52%;
+    --accent-foreground: 0 5% 12%;
     --destructive: 0 62% 40%;
-    --destructive-foreground: 48 38% 95%;
-    --border: 30 15% 22%;
-    --input: 30 15% 22%;
-    --ring: 36 45% 50%;
+    --destructive-foreground: 48 66% 91%;
+    --border: 0 5% 24%;
+    --input: 0 5% 24%;
+    --ring: 37 35% 52%;
   }
 }
 

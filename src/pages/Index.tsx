@@ -7,7 +7,7 @@ const maasai = "/maasai-steepe.webp";
 const lions = "/serengeti.webp";
 const ngorongoro = "/ngorongoro-crater.webp";
 const balloon = "/serengeti.webp";
-import DestinationCard from "@/components/DestinationCard";
+import DestinationsShowcase from "@/components/DestinationsShowcase";
 import SectionHeader from "@/components/SectionHeader";
 import MonthGuide from "@/components/MonthGuide";
 import { BLOG_POSTS } from "@/data/blogPosts";
@@ -62,64 +62,8 @@ const Index = () => {
         </div>
       </section>
 
-      {/* DESTINATIONS GRID — Land of the Big Five */}
-      <section className="pb-24 md:pb-36">
-        <div className="container">
-          <ScrollReveal>
-            <SectionHeader
-              eyebrow="Destinations"
-              title="Unwrap Destinations from the Savanna to the Sea."
-              description="From the legendary Big Five on the plains of the Serengeti to the turquoise waters of Zanzibar, discover the iconic landscapes that define Tanzania."
-            />
-          </ScrollReveal>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6 auto-rows-min mt-14">
-            <ScrollReveal animation="fade-up" delay={100}>
-              <DestinationCard
-                image="/serengeti.webp"
-                eyebrow="Northern Circuit"
-                title="The Serengeti"
-                description="Two million wildebeest thunder across 30,000 km² of open savanna in the world's greatest wildlife spectacle."
-                href="/destinations/serengeti"
-                size="tall"
-                badge="Best: Jun to Oct"
-                highlights={["Great Migration", "Big Five", "Hot Air Balloons", "Maasai Culture"]}
-              />
-            </ScrollReveal>
-            <ScrollReveal animation="fade-up" delay={200}>
-              <DestinationCard
-                image="/zanzibar.webp"
-                eyebrow="Indian Ocean"
-                title="Zanzibar"
-                description="A UNESCO World Heritage archipelago where Arab, Persian and Swahili cultures blend beneath swaying palms."
-                href="/destinations/zanzibar"
-                size="tall"
-                badge="Best: Jun to Feb"
-                highlights={["Spice Tours", "Stone Town", "Coral Reefs", "Dolphin Safaris"]}
-              />
-            </ScrollReveal>
-            <ScrollReveal animation="fade-up" delay={300}>
-              <DestinationCard
-                image="/ngorongoro-crater.webp"
-                eyebrow="UNESCO Heritage"
-                title="Ngorongoro Crater"
-                description="The world's largest intact volcanic caldera a self contained Eden sheltering 25,000 animals year round."
-                href="/destinations/ngorongoro"
-                size="tall"
-                badge="Year round"
-                highlights={["Black Rhino", "Flamingos", "Lion Prides", "Crater Floor Drive"]}
-              />
-            </ScrollReveal>
-          </div>
-          <ScrollReveal className="mt-12 text-center" delay={400}>
-            <Link
-              to="/destinations"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-accent text-accent-foreground font-semibold hover:bg-accent/90 transition-colors"
-            >
-              Explore all destinations <ArrowRight className="h-4 w-4" />
-            </Link>
-          </ScrollReveal>
-        </div>
-      </section>
+      {/* DESTINATIONS SHOWCASE — Where we operate */}
+      <DestinationsShowcase />
 
       {/* WHY US */}
       <section className="py-24 md:py-36 bg-muted/40">
@@ -170,11 +114,11 @@ const Index = () => {
 
       {/* EXPERIENCE STRIP */}
       <section className="relative py-32 md:py-56 overflow-hidden group">
-        <img 
-          src="/tz-vehicle.webp" 
-          alt="Tanzania Unwrapped Adventure Vehicle" 
-          className="absolute inset-0 w-full h-full object-cover transition-transform duration-[5s] group-hover:scale-110" 
-          loading="lazy" 
+        <div
+          role="img"
+          aria-label="Tanzania Unwrapped Adventure Vehicle"
+          className="absolute inset-0 bg-cover bg-center md:bg-fixed"
+          style={{ backgroundImage: "url('/tz-vehicle.webp')" }}
         />
         <div className="absolute inset-0 bg-ink/40 group-hover:bg-ink/50 transition-colors duration-1000" />
         

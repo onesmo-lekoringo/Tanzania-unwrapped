@@ -277,7 +277,7 @@ const Packages = () => {
         <div className="absolute top-0 right-0 -mr-20 -mt-20 h-96 w-96 bg-accent/10 rounded-full blur-3xl" />
         <div className="absolute bottom-0 left-0 -ml-20 -mb-20 h-96 w-96 bg-accent/5 rounded-full blur-3xl" />
         
-        <div className="container relative z-10">
+        <div className="container relative z-10 text-center">
           <SectionHeader
             title="Don't see exactly what you want?"
             description="Most of our travellers start with a blank page. Tell us your dates, your dreams, and your budget we'll handle the rest."
