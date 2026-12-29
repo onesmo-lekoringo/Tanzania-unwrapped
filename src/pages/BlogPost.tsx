@@ -79,60 +79,35 @@ const BlogPost = () => {
 
       {/* Content Section */}
       <section className="py-16 md:py-24">
-        <div className="container max-w-4xl">
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-16">
-            {/* Main Content */}
-            <div>
-              <div 
-                className="prose prose-lg max-w-none prose-headings:font-display prose-headings:font-bold prose-headings:text-foreground prose-h2:text-3xl prose-h2:mt-12 prose-h2:mb-4 prose-h3:text-2xl prose-h3:mt-8 prose-h3:mb-3 prose-p:text-foreground/80 prose-p:leading-relaxed prose-a:text-accent prose-a:font-semibold prose-a:underline prose-a:underline-offset-4 hover:prose-a:text-accent/80 prose-ul:my-6 prose-li:text-foreground/80 prose-li:marker:text-accent prose-img:rounded-3xl prose-img:shadow-elegant prose-img:my-10 prose-figcaption:text-center prose-figcaption:italic prose-figcaption:text-muted-foreground prose-strong:text-foreground"
-                dangerouslySetInnerHTML={{ __html: post.content }}
-              />
-              
-              {/* Footer sharing */}
-              <div className="mt-16 pt-10 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-6">
-                <div className="flex items-center gap-4">
-                  <span className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Share story</span>
-                  <div className="flex gap-2">
-                    <Button variant="outline" size="icon" className="rounded-full hover:bg-accent hover:text-accent-foreground" onClick={handleCopyLink}>
-                      <LinkIcon className="h-4 w-4" />
-                    </Button>
-                    <Button variant="outline" size="icon" className="rounded-full hover:bg-blue-600 hover:text-white border-none">
-                      <Facebook className="h-4 w-4" />
-                    </Button>
-                    <Button variant="outline" size="icon" className="rounded-full hover:bg-sky-500 hover:text-white border-none">
-                      <Twitter className="h-4 w-4" />
-                    </Button>
-                  </div>
+        <div className="container max-w-3xl">
+          {/* Main Content */}
+          <div>
+            <div 
+              className="prose prose-lg max-w-none prose-headings:font-display prose-headings:font-bold prose-headings:text-foreground prose-h2:text-3xl prose-h2:mt-12 prose-h2:mb-4 prose-h3:text-2xl prose-h3:mt-8 prose-h3:mb-3 prose-p:text-foreground/80 prose-p:leading-relaxed prose-a:text-accent prose-a:font-semibold prose-a:underline prose-a:underline-offset-4 hover:prose-a:text-accent/80 prose-ul:my-6 prose-li:text-foreground/80 prose-li:marker:text-accent prose-img:rounded-3xl prose-img:shadow-elegant prose-img:my-10 prose-figcaption:text-center prose-figcaption:italic prose-figcaption:text-muted-foreground prose-strong:text-foreground"
+              dangerouslySetInnerHTML={{ __html: post.content }}
+            />
+            
+            {/* Footer sharing */}
+            <div className="mt-16 pt-10 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-6">
+              <div className="flex items-center gap-4">
+                <span className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Share story</span>
+                <div className="flex gap-2">
+                  <Button variant="outline" size="icon" className="rounded-full hover:bg-accent hover:text-accent-foreground" onClick={handleCopyLink}>
+                    <LinkIcon className="h-4 w-4" />
+                  </Button>
+                  <Button variant="outline" size="icon" className="rounded-full hover:bg-blue-600 hover:text-white border-none">
+                    <Facebook className="h-4 w-4" />
+                  </Button>
+                  <Button variant="outline" size="icon" className="rounded-full hover:bg-sky-500 hover:text-white border-none">
+                    <Twitter className="h-4 w-4" />
+                  </Button>
                 </div>
-                
-                <Link to="/plan" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-accent text-accent-foreground px-8 py-4 rounded-full font-bold transition-all shadow-xl hover:-translate-y-1">
-                  Start your own journey
-                </Link>
               </div>
+              
+              <Link to="/plan" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-accent text-accent-foreground px-8 py-4 rounded-full font-bold transition-all shadow-xl hover:-translate-y-1">
+                Start your own journey
+              </Link>
             </div>
-
-            {/* Sidebar / Recommended */}
-            <aside className="lg:w-64 space-y-12">
-              <ScrollReveal animation="fade-up" delay={400}>
-                <div className="bg-muted/30 rounded-3xl p-8 border border-border/50 sticky top-32">
-                  <h4 className="font-display font-bold text-xl mb-6">Expert Insight</h4>
-                  <div className="space-y-6">
-                    <p className="text-sm text-muted-foreground leading-relaxed italic">
-                      "At Tanzania Unwrapped, we believe the best stories aren't just seen—they're lived. This guide is built on over 15 years of local expertise."
-                    </p>
-                    <div className="flex items-center gap-3 pt-4 border-t border-border/50">
-                      <div className="h-10 w-10 rounded-full bg-accent/20 flex items-center justify-center font-bold text-accent">
-                        TU
-                      </div>
-                      <div>
-                        <div className="text-sm font-bold">The Team</div>
-                        <div className="text-xs text-muted-foreground">Arusha, TZ</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </ScrollReveal>
-            </aside>
           </div>
         </div>
       </section>
