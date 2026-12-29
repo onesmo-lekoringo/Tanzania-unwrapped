@@ -22,7 +22,7 @@ export const BLOG_POSTS: BlogPost[] = [
     id: 1,
     category: "Safari",
     date: "December 29, 2026",
-    readTime: "9 min read",
+    readTime: "15 min read",
     title: "Tanzania Safari and Zanzibar: How to Plan the Perfect Trip",
     excerpt: "Plan your Tanzania safari and Zanzibar trip: how many days, north vs south, why beach comes last, plus visas, insurance and health tips.",
     image: "/blog/blog-wildlife-safari.webp",

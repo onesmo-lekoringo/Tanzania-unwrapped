@@ -38,20 +38,20 @@ const BlogPost = () => {
   return (
     <div className="bg-background min-h-screen">
       {/* Hero Section */}
-      <section className="relative h-[60vh] md:h-[70vh] min-h-[400px] overflow-hidden">
+      <section className="relative min-h-[65vh] md:min-h-[72vh] flex items-end pt-36 md:pt-44 pb-12 md:pb-20 overflow-hidden">
         <img 
           src={post.image} 
           alt={post.title} 
           className="absolute inset-0 w-full h-full object-cover" 
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-ink/35" />
         
-        <div className="absolute inset-0 flex items-end">
-          <div className="container pb-12 md:pb-20">
+        <div className="relative z-10 w-full">
+          <div className="container">
             <ScrollReveal animation="fade-up">
               <Link 
                 to="/blog" 
-                className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors mb-8 group"
+                className="inline-flex items-center gap-2 text-foreground/80 hover:text-foreground transition-colors mb-8 group"
               >
                 <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-1" />
                 Back to Journal
