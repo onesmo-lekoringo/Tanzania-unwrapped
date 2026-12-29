@@ -74,7 +74,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h3>Head North for the Big Names</h3>
       <figure>
-        <img src="/mount-kilimanjaro.webp" alt="Northern Tanzania highlands and Mount Kilimanjaro landscape" />
+        <img src="/blog/head-north-kilimanjaro.webp" alt="Trekkers heading north toward Mount Kilimanjaro in northern Tanzania" />
         <figcaption>Most northern Tanzania adventures begin near Arusha or Mount Kilimanjaro.</figcaption>
       </figure>
       <p>If you’ve watched wildlife documentaries, you’ve probably seen northern Tanzania. This circuit includes the Serengeti, Ngorongoro Crater, Tarangire and Lake Manyara. Most trips begin in Arusha or near Kilimanjaro.</p>
