@@ -100,6 +100,8 @@ const months: MonthData[] = [
 ];
 
 const MonthGuide = () => {
+  const currentMonthId = months[new Date().getMonth()]?.id ?? "jan";
+
   const getSeasonIcon = (season: string) => {
     switch (season) {
       case "Dry Season":
@@ -128,7 +130,7 @@ const MonthGuide = () => {
 
   return (
     <div className="w-full max-w-5xl mx-auto px-4">
-      <Tabs defaultValue="jan" className="w-full">
+      <Tabs defaultValue={currentMonthId} className="w-full">
         <div className="relative mb-12">
           {/* Scrollable container for tabs on mobile */}
           <div className="overflow-x-auto pb-4 no-scrollbar">
