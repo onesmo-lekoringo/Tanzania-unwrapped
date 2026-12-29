@@ -82,9 +82,9 @@ const BlogPost = () => {
         <div className="container max-w-4xl">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-16">
             {/* Main Content */}
-            <ScrollReveal animation="fade-in" delay={200}>
+            <div>
               <div 
-                className="prose prose-lg prose-headings:font-display prose-headings:font-bold prose-headings:text-foreground prose-p:text-muted-foreground prose-p:leading-relaxed prose-img:rounded-3xl prose-img:shadow-elegant prose-img:my-12 prose-figcaption:text-center prose-figcaption:italic prose-figcaption:text-muted-foreground prose-strong:text-foreground prose-li:text-muted-foreground"
+                className="prose prose-lg max-w-none prose-headings:font-display prose-headings:font-bold prose-headings:text-foreground prose-h2:text-3xl prose-h2:mt-12 prose-h2:mb-4 prose-h3:text-2xl prose-h3:mt-8 prose-h3:mb-3 prose-p:text-foreground/80 prose-p:leading-relaxed prose-a:text-accent prose-a:font-semibold prose-a:underline prose-a:underline-offset-4 hover:prose-a:text-accent/80 prose-ul:my-6 prose-li:text-foreground/80 prose-li:marker:text-accent prose-img:rounded-3xl prose-img:shadow-elegant prose-img:my-10 prose-figcaption:text-center prose-figcaption:italic prose-figcaption:text-muted-foreground prose-strong:text-foreground"
                 dangerouslySetInnerHTML={{ __html: post.content }}
               />
               
@@ -109,7 +109,7 @@ const BlogPost = () => {
                   Start your own journey
                 </Link>
               </div>
-            </ScrollReveal>
+            </div>
 
             {/* Sidebar / Recommended */}
             <aside className="lg:w-64 space-y-12">
