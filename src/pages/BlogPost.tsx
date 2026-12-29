@@ -138,57 +138,59 @@ const BlogPost = () => {
       </section>
 
       {/* More Stories */}
-      <section className="py-24 bg-muted/20">
-        <div className="container">
-          <div className="flex items-end justify-between mb-12">
-            <div>
-              <h2 className="font-display font-bold text-3xl md:text-4xl mb-4">Keep Reading</h2>
-              <p className="text-muted-foreground">More dispatches from the heart of Tanzania.</p>
+      {BLOG_POSTS.filter((p) => p.slug !== post.slug).length > 0 && (
+        <section className="py-24 bg-muted/20">
+          <div className="container">
+            <div className="flex items-end justify-between mb-12">
+              <div>
+                <h2 className="font-display font-bold text-3xl md:text-4xl mb-4">Keep Reading</h2>
+                <p className="text-muted-foreground">More dispatches from the heart of Tanzania.</p>
+              </div>
+              <Link to="/blog" className="hidden sm:flex items-center gap-2 text-accent font-bold uppercase tracking-widest text-xs hover:gap-3 transition-all">
+                View all stories <ArrowLeft className="h-4 w-4 rotate-180" />
+              </Link>
             </div>
-            <Link to="/blog" className="hidden sm:flex items-center gap-2 text-accent font-bold uppercase tracking-widest text-xs hover:gap-3 transition-all">
-              View all stories <ArrowLeft className="h-4 w-4 rotate-180" />
-            </Link>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {BLOG_POSTS
-              .filter((p) => p.slug !== post.slug)
-              .slice(0, 3)
-              .map((p, i) => (
-                <ScrollReveal key={p.id} animation="fade-up" delay={i * 100}>
-                  <Link to={`/blog/${p.slug}`} className="group block h-full">
-                    <article className="bg-background rounded-3xl overflow-hidden border border-border/50 shadow-elegant hover:shadow-card-hover transition-all duration-500 h-full flex flex-col">
-                      <div className="aspect-[16/10] overflow-hidden">
-                        <img 
-                          src={p.image} 
-                          alt={p.title} 
-                          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
-                        />
-                      </div>
-                      <div className="p-8 flex-1 flex flex-col">
-                        <div className="flex items-center gap-3 mb-4">
-                          <Badge variant="outline" className="text-[9px] uppercase tracking-widest font-bold px-2 py-0.5">
-                            {p.category}
-                          </Badge>
-                          <span className="text-[10px] text-muted-foreground uppercase tracking-widest">{p.date}</span>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {BLOG_POSTS
+                .filter((p) => p.slug !== post.slug)
+                .slice(0, 3)
+                .map((p, i) => (
+                  <ScrollReveal key={p.id} animation="fade-up" delay={i * 100}>
+                    <Link to={`/blog/${p.slug}`} className="group block h-full">
+                      <article className="bg-background rounded-3xl overflow-hidden border border-border/50 shadow-elegant hover:shadow-card-hover transition-all duration-500 h-full flex flex-col">
+                        <div className="aspect-[16/10] overflow-hidden">
+                          <img 
+                            src={p.image} 
+                            alt={p.title} 
+                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+                          />
                         </div>
-                        <h3 className="font-display font-bold text-xl mb-4 text-foreground group-hover:text-accent transition-colors line-clamp-2">
-                          {p.title}
-                        </h3>
-                        <p className="text-muted-foreground text-sm line-clamp-2 mb-6">
-                          {p.excerpt}
-                        </p>
-                        <div className="mt-auto text-accent font-bold text-[10px] uppercase tracking-widest flex items-center gap-2">
-                          Read story <ArrowLeft className="h-3.5 w-3.5 rotate-180" />
+                        <div className="p-8 flex-1 flex flex-col">
+                          <div className="flex items-center gap-3 mb-4">
+                            <Badge variant="outline" className="text-[9px] uppercase tracking-widest font-bold px-2 py-0.5">
+                              {p.category}
+                            </Badge>
+                            <span className="text-[10px] text-muted-foreground uppercase tracking-widest">{p.date}</span>
+                          </div>
+                          <h3 className="font-display font-bold text-xl mb-4 text-foreground group-hover:text-accent transition-colors line-clamp-2">
+                            {p.title}
+                          </h3>
+                          <p className="text-muted-foreground text-sm line-clamp-2 mb-6">
+                            {p.excerpt}
+                          </p>
+                          <div className="mt-auto text-accent font-bold text-[10px] uppercase tracking-widest flex items-center gap-2">
+                            Read story <ArrowLeft className="h-3.5 w-3.5 rotate-180" />
+                          </div>
                         </div>
-                      </div>
-                    </article>
-                  </Link>
-                </ScrollReveal>
-              ))}
+                      </article>
+                    </Link>
+                  </ScrollReveal>
+                ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
     </div>
   );
 };
