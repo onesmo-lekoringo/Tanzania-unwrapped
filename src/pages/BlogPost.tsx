@@ -2,19 +2,15 @@ import { useParams, Link, useNavigate } from "react-router-dom";
 import { useEffect, useMemo, useState } from "react";
 import { BLOG_POSTS } from "@/data/blogPosts";
 import { ScrollReveal } from "@/components/ScrollReveal";
-import { Button } from "@/components/ui/button";
 import {
   Calendar,
   Clock,
   ArrowLeft,
-  Facebook,
-  Twitter,
-  Link as LinkIcon,
+  ArrowRight,
   List,
   ChevronDown,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { toast } from "sonner";
 import { cn } from "@/lib/utils";
 
 interface OutlineItem {
@@ -110,11 +106,6 @@ const BlogPost = () => {
   }, [outline]);
 
   if (!post) return null;
-
-  const handleCopyLink = () => {
-    navigator.clipboard.writeText(window.location.href);
-    toast.success("Link copied to clipboard!");
-  };
 
   const handleJumpTo = (id: string) => {
     const el = document.getElementById(id);
@@ -281,25 +272,23 @@ const BlogPost = () => {
                 dangerouslySetInnerHTML={{ __html: renderedHtml }}
               />
 
-              {/* Footer sharing */}
-              <div className="mt-16 pt-10 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-6">
-                <div className="flex items-center gap-4">
-                  <span className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Share story</span>
-                  <div className="flex gap-2">
-                    <Button variant="outline" size="icon" className="rounded-full hover:bg-accent hover:text-accent-foreground" onClick={handleCopyLink}>
-                      <LinkIcon className="h-4 w-4" />
-                    </Button>
-                    <Button variant="outline" size="icon" className="rounded-full hover:bg-blue-600 hover:text-white border-none">
-                      <Facebook className="h-4 w-4" />
-                    </Button>
-                    <Button variant="outline" size="icon" className="rounded-full hover:bg-sky-500 hover:text-white border-none">
-                      <Twitter className="h-4 w-4" />
-                    </Button>
-                  </div>
-                </div>
-
-                <Link to="/plan" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-accent text-accent-foreground px-8 py-4 rounded-full font-bold transition-all shadow-xl hover:-translate-y-1">
-                  Start your own journey
+              {/* Curated Article CTA */}
+              <div className="mt-16 rounded-2xl border border-border bg-card p-8 md:p-10 shadow-card">
+                <span className="inline-block text-[11px] font-bold uppercase tracking-[0.22em] text-accent mb-3">
+                  {post.cta?.eyebrow ?? "Tailor-made in Tanzania"}
+                </span>
+                <h3 className="font-display font-bold text-2xl md:text-3xl text-foreground leading-tight">
+                  {post.cta?.title ?? "Turn this guide into your own itinerary."}
+                </h3>
+                <p className="mt-3 text-base text-muted-foreground leading-relaxed max-w-2xl">
+                  {post.cta?.description ?? "Share your dates, pace, and wish list—our local team in Arusha will craft a private Tanzania journey built around you."}
+                </p>
+                <Link
+                  to={post.cta?.buttonHref ?? "/plan"}
+                  className="mt-7 inline-flex items-center gap-2 bg-accent text-accent-foreground px-7 py-3.5 rounded-full font-bold text-sm hover:bg-accent/90 transition-all shadow-lg hover:-translate-y-0.5"
+                >
+                  {post.cta?.buttonLabel ?? "Design my trip"}
+                  <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
             </article>

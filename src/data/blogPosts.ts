@@ -12,6 +12,13 @@ export interface BlogPost {
   metaDescription: string;
   keywords: string;
   content: string;
+  cta?: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    buttonLabel: string;
+    buttonHref: string;
+  };
   socialCaptions: string[];
 }
 
@@ -191,9 +198,199 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Save digital copies on your phone and keep printed copies in your hand luggage. Phones love running out of battery at dramatic moments.</p>
       <p>Rules can change, so check official sources again shortly before departure. Then you can turn your attention to the fun stuff. Which hat will look best beside an elephant? Now that’s a serious travel question.</p>
     `,
+    cta: {
+      eyebrow: "Ready to split your days?",
+      title: "Build your own bush-to-beach itinerary.",
+      description: "Tell us how many nights you have—7, 10, or 14—and whether you’re drawn to the Serengeti’s northern plains or the quiet wilds of the south. We’ll pair your safari with the right Zanzibar finale and handle every transfer in between.",
+      buttonLabel: "Plan my safari & Zanzibar trip",
+      buttonHref: "/plan"
+    },
     socialCaptions: [
       "Dreaming of lions at breakfast and ocean waves by the weekend? Read our complete guide to planning the perfect Tanzania safari and Zanzibar trip.",
       "Northern vs Southern safari circuits, how many days to split between bush and beach, plus 2026 visa & visitor insurance rules — all in one guide."
+    ]
+  },
+  {
+    id: 2,
+    category: "Travel Tips",
+    date: "December 31, 2026",
+    readTime: "13 min read",
+    title: "Packing for a Tanzania Safari and Zanzibar: Bush Flights, Layers & Local Rules",
+    excerpt: "Packing for a Tanzania safari and Zanzibar trip? Find tips on bush flight baggage limits, safari layers, Stone Town dress codes, plastic bag rules and tides.",
+    image: "/blog/zanzibar-sunset-beach.webp",
+    slug: "packing-for-tanzania-safari-and-zanzibar",
+    metaTitle: "Packing for a Tanzania Safari and Zanzibar: Baggage, Layers & Rules – Tanzania Unwrapped",
+    metaDescription: "Packing for a Tanzania safari and Zanzibar trip? Find tips on bush flight baggage limits, safari layers, Stone Town dress codes, plastic bag rules and tides.",
+    keywords: "Tanzania safari packing list, Zanzibar dress code, bush flight luggage limit Tanzania, Tanzania plastic bag ban, Coastal Aviation baggage, Auric Air baggage",
+    content: `
+      <h2>Soft Bags and Luggage Limits on Bush Flights</h2>
+      <p>As you are packing for your Tanzania safari and Zanzibar then meet your new travel buddy: the soft, squishy duffel bag. It may not look glamorous, but it’s a safari superstar. Your giant hard suitcase, sadly, may need to sit this one out.</p>
+      <p>Bush flights are a fun part of a Tanzania safari and Zanzibar holiday. You hop aboard a small plane and watch the landscape unfold below. You might even spot animals near the airstrip. Before take-off, though, your luggage has to pass the test.</p>
+
+      <h3>Why Soft Bags Win</h3>
+      <p>Small planes have small luggage holds and narrow doors. A soft bag can bend and squeeze into spaces where a rigid case can’t. Think yoga instructor versus refrigerator.</p>
+      <p>Some airlines require soft bags, while others strongly recommend them. Rules vary, so don’t gamble on your favourite suitcase. A duffel without wheels or a stiff frame is your safest bet.</p>
+      <p>Choose one with strong zips and comfy handles. A water-resistant fabric is handy when dust or drizzle appears. You don’t need anything fancy. Your socks won’t know the difference.</p>
+
+      <h3>How Much Can You Bring?</h3>
+      <figure>
+        <img src="/blog/bush-flight-plane.webp" alt="Regional turboprop aircraft parked on the tarmac in Tanzania" class="mx-auto max-h-[560px] w-auto object-cover" />
+        <figcaption>Regional and bush flights across Tanzania have strict luggage weight and bag-shape limits.</figcaption>
+      </figure>
+      <p>Here’s where you need to pay attention. Limits on the small planes usually fall between 15 and 20 kg.</p>
+      <p>For example, Coastal Aviation allows 15 kg, including your hand luggage. Meanwhile, Auric Air allows 20 kg, also including hand luggage.</p>
+      <p>Read that again. Your main bag, daypack and camera gear may all share one allowance. Those “just a few little things” can gang up quickly.</p>
+      <p>Your international ticket may allow much more. Unfortunately, your bush pilot isn’t bound by it. Pack for the strictest limit on your whole route. Then you won’t face a suitcase shuffle halfway through your holiday.</p>
+
+      <h3>Pack Light, Smile More</h3>
+      <p>Start with clothes you can wear more than once. A few breathable tops, comfortable trousers and a warm layer go a long way. Add swimwear and light cover-ups for Zanzibar.</p>
+      <p>Ask your lodges whether they offer laundry. If they do, you can leave half your wardrobe at home. Check for any items they can’t wash.</p>
+      <p>Shoes are sneaky luggage hogs. Wear your bulkiest comfortable pair on travel days. Pack sandals for the beach and skip the “maybe” shoes. You know the ones.</p>
+      <p>Decant toiletries into small containers. Do you really need a bottle of shampoo big enough for an elephant?</p>
+
+      <h3>Protect Your Precious Things</h3>
+      <p>Your daypack should hold the items you can’t replace easily. Think passport, medicines, money, camera and chargers. Keep it small enough to handle comfortably.</p>
+      <p>Space onboard can be tight, so your daypack may travel in the hold. Remove fragile items and keep essentials handy before handing it over. Ask the crew what you can carry with you.</p>
+      <p>Pack power banks carefully. Keep them with you, never in checked luggage. Airline battery rules still apply, even when elephants are nearby.</p>
+
+      <h3>What If You’re Over the Limit?</h3>
+      <p>Don’t assume someone will wave you through with a smile. Extra bags may cost money, travel later or stay behind.</p>
+      <p>Some airlines offer extra weight or a larger allowance for a fee. Arrange it before you fly, because space isn’t guaranteed. You may also be able to store luggage and collect it later. Confirm that your route actually returns to the same place.</p>
+
+      <h3>Do the Bathroom Scale Test</h3>
+      <p>Pack your bag a few days before leaving. Weigh it with everything inside, then add your daypack. Aim to have a little room for souvenirs.</p>
+      <p>Too heavy? Remove the duplicate outfits first. Your giraffe friends won’t complain if you wear the same shirt twice.</p>
+      <p>Finally, check the latest baggage rules for every airline on your ticket. Look at weight, bag size and whether soft bags are required.</p>
+      <p>A lighter bag means less fuss and more time enjoying your adventure. You’ll glide from dusty airstrips to sandy beaches with a grin. And if your duffel looks a bit floppy, congratulations. It’s ready for its big safari moment.</p>
+
+      <h2>Layers and Colours for Chilly Dawns and Hot Afternoons</h2>
+      <p>You picture Africa and think of blazing sunshine. Then your first safari morning arrives, and your teeth start chattering. Surprise!</p>
+      <p>Early starts can feel properly chilly, especially in the highlands and during the cooler months. By lunchtime, you may be peeling off clothes like an enthusiastic onion. The secret is simple: dress in layers.</p>
+
+      <h3>Build Your Safari Onion</h3>
+      <p>Start with a breathable T-shirt or light long-sleeved shirt. It should feel comfortable when the day warms up. Loose fabrics that dry quickly are your friends.</p>
+      <p>Add a warm fleece or sweater on top. It’s cosy, easy to remove and great for sleepy morning drives. Then pack a light jacket that blocks wind and drizzle.</p>
+      <p>Why the wind protection? A moving safari vehicle can create a surprisingly brisk breeze. Your heroic “I’m never cold” speech may end quickly.</p>
+      <p>For your legs, choose light, comfortable trousers. Convertible pairs can be useful, but they aren’t essential. Jeans can work for cool drives, though they feel warm later and dry slowly.</p>
+      <p>If you’re visiting the Ngorongoro highlands, bring an extra warm layer. A soft hat and thin gloves can make dawn much happier. They barely take up space in your duffel.</p>
+
+      <h3>Choose Colours That Play Nicely</h3>
+      <p>Your safari wardrobe doesn’t need to look like a movie costume. You can leave the giant explorer outfit at home.</p>
+      <p>Think khaki, beige, olive, brown and other soft earthy shades. These colours blend nicely with the bush and don’t shout for attention. They’re also handy for mixing and matching.</p>
+      <p>White shows dust with impressive speed. Your crisp shirt may become “vintage beige” before breakfast.</p>
+      <p>Try to avoid dark blue and black, especially in areas with tsetse flies. These colours can attract the little pests, and their bites pack a punch. Bright shades aren’t ideal for walking safaris either.</p>
+      <p>Skip camouflage completely. It can be mistaken for military clothing and may cause trouble. This applies to bags and hats too, so check before packing.</p>
+
+      <h3>Protect Your Head and Toes</h3>
+      <p>The afternoon sun means business. Bring a brimmed hat, sunglasses and sunscreen. Choose a hat with a chin strap if possible. Otherwise, the wind may adopt it.</p>
+      <p>Closed, comfortable shoes work well for safari. You don’t usually need huge boots for game drives. Walking safaris call for sturdy footwear with good grip.</p>
+      <p>Break in your shoes before your trip. Blisters are terrible holiday souvenirs.</p>
+      <p>Around camp, sandals can give your feet a breather. Wear socks and closed shoes outdoors after dark when your camp advises it.</p>
+
+      <h3>Switch to Island Mode</h3>
+      <figure>
+        <img src="/blog/zanzibar-sunset-beach.webp" alt="Golden sunset over the ocean waves in Zanzibar" class="mx-auto max-h-[560px] w-auto object-cover" />
+        <figcaption>Warm ocean sunsets in Zanzibar call for airy, relaxed island layers.</figcaption>
+      </figure>
+      <p><a href="/destinations/zanzibar">Zanzibar</a> brings warm sea air and a different style challenge. Your thick safari fleece can finally enjoy retirement.</p>
+      <p>Pack airy shirts, loose dresses, shorts and swimwear. Brighter colours are welcome around the beach. Go ahead and unleash that cheerful shirt.</p>
+      <p>When you visit Stone Town or local villages, dress modestly. Cover your shoulders and knees, whoever you are. A light scarf or wrap can help, but check that it gives enough coverage. Keep swimwear for the beach or pool.</p>
+      <p>Evenings may bring breezes and mosquitoes. A light long-sleeved top and trousers are useful for both. Add repellent for better protection.</p>
+
+      <h3>Your Mix-and-Match Packing Plan</h3>
+      <p>For a week or more, try three or four tops and two pairs of trousers. Add one fleece, one light jacket and comfortable sleepwear.</p>
+      <p>Pack enough underwear and socks, or arrange laundry along the way. Include two swimming outfits and a few relaxed beach pieces.</p>
+      <p>Before buying anything new, check your own wardrobe. That old hiking shirt may be ready for adventure. Practical beats fancy when you’re watching elephants.</p>
+      <p>Your Tanzania safari and Zanzibar suitcase should help you feel comfortable, not fashionably confused. Think layers for the bush and breezy pieces for the coast.</p>
+      <p>Keep your warm top within reach on travel days. You never want it buried beneath three pairs of sandals.</p>
+      <p>Most importantly, wear clothes you can relax and move in. You’ll have wildlife to spot, ocean views to enjoy and snacks to defend from cheeky monkeys. Your outfit only needs to do its job. You can handle the fabulous holiday smile.</p>
+
+      <h2>Modest Dress for Stone Town and Local Villages</h2>
+      <p>Stone Town is a delicious maze of carved doors, busy markets and curious cats. You’ll probably turn a corner and forget where you were going. That’s part of the fun!</p>
+      <p>Before you wander off, give your outfit a quick check. Your tiny beach shorts have had a lovely morning. Now it’s time for something with a bit more coverage.</p>
+
+      <h3>Why Dress Matters on Your Tanzania Safari and Zanzibar Trip</h3>
+      <p>Zanzibar is home to a mostly Muslim community, and modest clothing is part of everyday respect. You’re visiting places where people work, pray, shop and raise their families.</p>
+      <p>Think of it like visiting someone’s home. You’d probably avoid marching through the kitchen in dripping swimwear.</p>
+      <p>A simple rule is to cover your shoulders, chest, midriff and knees. This applies to everyone, not just women. Gentlemen, your shirt needs to come to town too.</p>
+      <p>Beachwear belongs at the beach or pool. Even if you’re only grabbing water, pull on proper clothes first. A sheer cover-up may not do the job.</p>
+
+      <h3>What to Wear in Town: Tanzania Safari and Zanzibar Style</h3>
+      <p>You don’t need a whole new wardrobe or a complicated costume. Comfortable, loose pieces work beautifully.</p>
+      <p>Try a short-sleeved shirt with long shorts that cover your knees. Light trousers are another easy choice. You could wear a flowing skirt or a long dress with sleeves.</p>
+      <p>Breathable cotton and linen blends can feel pleasant in the warmth. Choose clothes that don’t cling or turn see-through in bright sunshine.</p>
+      <p>Carry a large scarf in your daypack. You can use it to cover your shoulders when needed. It also offers shade when the sun gets a little too friendly.</p>
+      <p>Comfortable shoes matter as well. Stone Town’s lanes can be uneven, and shopping takes surprisingly serious footwork. Easy-to-remove sandals are helpful where shoes must come off.</p>
+
+      <h3>Village Manners for Your Tanzania Safari and Zanzibar Adventure</h3>
+      <p>Village visits can give you a lovely glimpse of daily island life. Dress modestly from the moment you arrive, even if your beach hotel is nearby.</p>
+      <p>Your guide can explain local customs and help you greet people politely. Try saying “Jambo” or “Habari” with a warm smile. A little effort can open a friendly conversation.</p>
+      <p>Ask before taking photos, especially of people and their homes. If someone says no, smile and lower your camera. Your memory can handle that one.</p>
+      <p>Be thoughtful around mosques and other places of worship. Ask whether visitors may enter before stepping inside. You may need extra covering or need to remove your shoes.</p>
+      <p>Save big public cuddles for private moments. Holding hands may be fine, but keep displays of affection gentle.</p>
+
+      <h3>Ramadan Tips for Your Tanzania Safari and Zanzibar Holiday</h3>
+      <p>Are you visiting during Ramadan? Dress with extra care and pay attention to local advice.</p>
+      <p>Many residents fast from dawn until sunset. Avoid eating, drinking or smoking openly in public during those hours. Your hotel or guide can suggest suitable places for meals.</p>
+      <p>Ramadan dates move each year, so check them while planning. Opening hours may change too. Evenings can feel lively as people gather to break their fast.</p>
+
+      <h3>Packing Once for Your Tanzania Safari and Zanzibar Escape</h3>
+      <p>Your light safari trousers can happily explore town with you. Pair them with a clean, breathable top, and you’re ready.</p>
+      <p>Pack two or three respectful outfits that are easy to mix. Keep one handy for your arrival day. You won’t want to search your entire duffel beside the ferry.</p>
+      <p>If you’re taking a beach transfer through a village, dress for the journey. Change into swimwear once you reach your beach spot.</p>
+      <p>Not sure if an outfit works? Choose the roomier, longer option. You can also ask your accommodation team before heading out.</p>
+      <p>Modest dressing doesn’t mean leaving your personality behind. Enjoy colourful fabrics, cheerful prints and your favourite sun hat. You can look relaxed and stylish while showing respect.</p>
+      <p>Then off you go! Admire the doors, taste something delicious and let your guide rescue you from the maze. Your outfit is sorted, even if your sense of direction is still on holiday.</p>
+
+      <h2>The Plastic Bag Ban and Other Surprises</h2>
+      <p>You’ve packed your sun hat, rolled your socks and feel wonderfully organized. But what’s that crinkling noise in your suitcase? Uh-oh. It’s a plastic bag, and it wasn’t invited.</p>
+      <p>A few local rules and quirks can catch visitors off guard. Meet them now, and they’ll be far less dramatic later.</p>
+
+      <h3>Say Goodbye to Plastic Carrier Bags</h3>
+      <p>Your Tanzania safari and Zanzibar packing should be free of plastic shopping bags. Tanzania banned their import, sale and use from 1 June 2019. That includes the old bag hiding around your muddy shoes. Officials can confiscate them at the airport and fine you.</p>
+      <p><a href="https://zanzibarauthority.com/en/articles/zanzibar-customs-what-you-cannot-bring" target="_blank" rel="noopener noreferrer">Read more here</a></p>
+      <p>Use fabric shoe bags, packing cubes or a cotton tote instead. Your laundry will feel terribly sophisticated.</p>
+      <p>What about small zip-top bags for toiletries? Guidance generally says they’re fine if you keep them. Want zero worries? Pack a reusable liquids pouch. Check your airline’s security rules too.</p>
+
+      <h3>Think Twice About Your Drone</h3>
+      <p>You may dream of filming your Tanzania safari and Zanzibar adventure from the sky. Before your drone grows excited, check the paperwork.</p>
+      <p>You’ll need permission from the aviation authority, and national parks require separate approval. Flying without it can get your drone seized. Approval can take time, so don’t leave it until the airport taxi.</p>
+      <p>For many holidaymakers, leaving it home is the easiest choice. Your regular camera can still capture wonderful memories. The elephants will appreciate the peace.</p>
+
+      <h3>Keep Some Shillings Handy</h3>
+      <p>On a Tanzania safari and Zanzibar holiday, your wallet may need a little planning. Carry Tanzanian shillings for snacks, market finds and everyday spending. Rules now limit the use of foreign currency for local payments.</p>
+      <p>Cards are useful in many larger businesses, but don’t expect them everywhere. Ask about payment before ordering that giant seafood lunch.</p>
+      <p>US dollars can still help with certain visa or travel costs. Bring clean, newer notes, and confirm what each provider accepts. Old or torn notes may get a polite “no thank you.”</p>
+
+      <h3>Meet Swahili Time</h3>
+      <p>Here’s a surprise that can make your Tanzania safari and Zanzibar plans very interesting. Swahili time counts the hours from around sunrise and sunset.</p>
+      <p>So, 7 a.m. is called the first hour of the morning. Confused? Your watch probably is too.</p>
+      <p>Tour companies usually use international time with visitors. Still, confirm pickup times when arranging something locally. A quick “Is that 7 a.m.?” can save your breakfast.</p>
+
+      <h3>Watch the Disappearing Sea</h3>
+      <p>You arrive at the beach ready for a swim. But the ocean seems to have popped out for lunch.</p>
+      <p>Parts of Zanzibar have big tides that leave long stretches of sand and reef. Check tide times before choosing your beach or planning a swim. Low tide can be beautiful, especially for a gentle stroll.</p>
+      <p>Wear protective water shoes where the ground is rocky. Watch for sea urchins, and avoid stepping on coral. Your toes and the reef will both thank you.</p>
+
+      <h3>Don’t Take the Beach Home</h3>
+      <p>That pretty shell may look like the perfect souvenir. Leave it where you found it. Collecting or exporting shells and coral can cause trouble, besides harming nature.</p>
+      <p>Take a photo instead. It weighs nothing and won’t make your suitcase smell like low tide.</p>
+
+      <h3>Your Surprise-Proof Checklist</h3>
+      <p>Before you leave, remove plastic carrier bags and check your gadgets. Organize a payment plan, then glance at the tide forecast after arrival.</p>
+      <p>Rules can change, so check current official guidance shortly before traveling. Your accommodation or tour provider can help with local questions too.</p>
+      <p>The best surprises should be a sleepy lion or a gorgeous island sunset. A confiscated bag doesn’t deserve a place in your holiday stories. Pack smart, stay curious and enjoy the adventure. And yes, check that suitcase one more time. We heard something crinkle.</p>
+    `,
+    cta: {
+      eyebrow: "Duffel packed & ready?",
+      title: "Let us handle the bush flights, lodges & transfers.",
+      description: "From confirming exact baggage allowances on your domestic hops to pairing lodges with laundry service and smooth transfers to Zanzibar, our Arusha team coordinates every detail so you can pack light and travel easy.",
+      buttonLabel: "Explore safari & beach packages",
+      buttonHref: "/packages"
+    },
+    socialCaptions: [
+      "Packing for a Tanzania safari and Zanzibar? Here's everything you need to know about bush flight soft bags, safari layers, Stone Town dress codes, and the plastic bag ban.",
+      "Think yoga instructor vs refrigerator when packing for bush flights! Read our complete Tanzania & Zanzibar packing guide."
     ]
   }
 ];
