@@ -35,7 +35,7 @@ export const BLOG_POSTS: BlogPost[] = [
     image: "/blog/blog-wildlife-safari.webp",
     slug: "tanzania-safari-and-zanzibar-how-to-plan-the-perfect-trip",
     featured: true,
-    metaTitle: "Tanzania Safari and Zanzibar: How to Plan the Perfect Trip – Tanzania Unwrapped",
+    metaTitle: "Tanzania Safari and Zanzibar: How to Plan the Perfect Trip | Tanzania Unwrapped",
     metaDescription: "Plan your Tanzania safari and Zanzibar trip: how many days, north vs south, why beach comes last, plus visas, insurance and health tips.",
     keywords: "Tanzania safari and Zanzibar, Tanzania safari planning, northern vs southern safari circuit, Zanzibar beach holiday, Tanzania visa, Tanzania visitor insurance",
     content: `
@@ -46,7 +46,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>For most people, ten days is a lovely place to start. You could spend six days on safari and four days by the sea. That gives you time for adventure without coming home more tired than before.</p>
       <p>Think of the safari as the exciting part of your story. You’ll wake early, bounce along dusty tracks and scan the grass for twitching ears. It’s thrilling, but it can also wear you out.</p>
       <p>Zanzibar is your happy ending. Here, your biggest decision might be whether to swim before lunch or after it.</p>
-      <p>Remember to count travel time too. Your first and last days may disappear into airports, transfers and check-ins. A “ten-day holiday” can feel much shorter if you forget this.</p>
+      <p>Remember to count travel time too. Your first and last days may disappear into airports, transfers and check ins. A “ten day holiday” can feel much shorter if you forget this.</p>
 
       <h2>Short on Time? Try Seven or Eight Days for the Tanzania safari and Zanzibar</h2>
       <p>Only have a week? You can still enjoy both, as long as you keep things simple. Try four days on safari and three or four at the beach.</p>
@@ -55,7 +55,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>A short flight can take you toward the coast and save precious hours. Check the schedules early, because connections can shape your whole plan.</p>
 
       <h2>Got Ten to Twelve Days? Lucky You!</h2>
-      <p>This is the sweet spot for many first-time visitors. You can give the bush six or seven days and keep four or five for the island.</p>
+      <p>This is the sweet spot for many first time visitors. You can give the bush six or seven days and keep four or five for the island.</p>
       <p>With this much time, you can add the Serengeti without rushing quite so much. Its wide plains deserve more than a quick wave from your jeep. Stay at least two or three nights if you can.</p>
       <p>Wildlife doesn’t follow your diary. A leopard may nap all morning, then suddenly decide to show off. Extra time gives you more chances to catch those special moments.</p>
       <p>On the beach side, you can mix lazy days with a little exploring. Wander through Stone Town, join a spice tour or take a boat trip. You can also do absolutely nothing. That counts as an activity on holiday.</p>
@@ -77,7 +77,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h2>Northern Versus Southern Safari Circuits</h2>
       <p>You’ve decided on a Tanzania safari and Zanzibar holiday. High five! Now comes another delicious decision: should you head north or south?</p>
-      <p>The north is the famous one with the star-studded cast. The south is the quieter cousin who knows all the secret spots. Both can give you goosebumps, so there’s no wrong answer. There’s only the circuit that suits you best.</p>
+      <p>The north is the famous one with the star studded cast. The south is the quieter cousin who knows all the secret spots. Both can give you goosebumps, so there’s no wrong answer. There’s only the circuit that suits you best.</p>
 
       <h3>Head North for the Big Names</h3>
       <figure>
@@ -88,7 +88,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>The Serengeti is where your eyes may struggle to find the edge. Golden plains stretch far into the distance. You might see lions lounging on rocks or cheetahs scanning for lunch. The Great Migration also moves through this ecosystem during the year.</p>
       <p>Next, you can peer into the Ngorongoro Crater. It’s like a giant natural bowl filled with wildlife. Buffalo, zebras, hippos and elephants all share the neighbourhood.</p>
       <p>Tarangire brings huge baobab trees and impressive elephant herds. Lake Manyara adds forests, birds and cheeky baboons. You get plenty of variety without repeating the same view each day.</p>
-      <p>The catch? You’ll have company. Popular sightings can attract several vehicles, especially during busy months. A lion may look calm, but your camera-clicking neighbours might not.</p>
+      <p>The catch? You’ll have company. Popular sightings can attract several vehicles, especially during busy months. A lion may look calm, but your camera clicking neighbours might not.</p>
 
       <h3>Go South for Space and Surprises</h3>
       <p>Do you like the idea of fewer vehicles and a wilder feel? Point your compass south. The main stars here are Nyerere National Park and Ruaha National Park. Mikumi is another handy option.</p>
@@ -105,7 +105,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h3>North or South: Your Quick Match</h3>
       <p>Choose the north if this is your first safari and you want classic scenes. It’s also a strong pick if the Serengeti has lived on your wish list for years.</p>
       <p>Choose the south if you’ve been on safari before or love peaceful surroundings. It suits you if a boat trip sounds as exciting as a game drive.</p>
-      <p>First-timers can absolutely enjoy the south, too. You don’t need a special safari badge. You simply need curiosity and realistic expectations.</p>
+      <p>First timers can absolutely enjoy the south, too. You don’t need a special safari badge. You simply need curiosity and realistic expectations.</p>
       <p>Traveling in the greener months? Ask which roads, camps and activities will be open. For many travellers, June to October is a lovely time for either circuit.</p>
 
       <h3>Can You Have Both?</h3>
@@ -142,7 +142,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h3>A Smoother Journey from Bush to Blue</h3>
       <p>Many routes let you fly from a safari airstrip to Zanzibar. Some are direct, while others include stops or connections. Either way, you’re heading toward a delicious change of scenery.</p>
-      <p>In the morning, you might watch wildlife from your vehicle. Later, you could be watching wooden dhows glide across the water. That’s quite a glow-up for one day!</p>
+      <p>In the morning, you might watch wildlife from your vehicle. Later, you could be watching wooden dhows glide across the water. That’s quite a glow up for one day!</p>
       <p>Don’t plan too much for arrival afternoon. Flights can run late, and road transfers vary. Give yourself time to check in, freshen up and find the sea.</p>
       <p>Check your journey home as well. An international connection may require an extra flight or an overnight stay. Leave a comfortable gap, especially when your flights are booked separately.</p>
 
@@ -152,7 +152,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Beach first can work nicely if you want your holiday to build toward a big wildlife finale. Just remember that safari mornings will arrive with enthusiasm.</p>
 
       <h3>Your Happy Holiday Order</h3>
-      <p>So, what should you choose? For most first-time visitors, safari followed by sand is a winning combination. You begin with wonder and finish with rest.</p>
+      <p>So, what should you choose? For most first time visitors, safari followed by sand is a winning combination. You begin with wonder and finish with rest.</p>
       <p>Your Tanzania safari and Zanzibar plan should still match your energy, budget and travel times. Ask yourself how you want to feel when you head home.</p>
       <p>If your answer is “happy, rested and full of stories,” put the beach at the end. The lions can handle the excitement first. Then the ocean can take care of the slow goodbye.</p>
 
@@ -165,7 +165,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h3>Sort Your Visa</h3>
       <p>Many visitors need a visa, while some nationalities can enter without one. Check the rule for your own passport before you pay.</p>
       <p>For many travellers, the ordinary tourist visa costs US$50 and allows a single entry for up to 90 days. Good news: it covers both the mainland and Zanzibar.</p>
-      <p>Are you traveling on a US passport? Your rule is different. You’ll need a multiple-entry visa, currently listed at US$100.</p>
+      <p>Are you traveling on a US passport? Your rule is different. You’ll need a multiple entry visa, currently listed at US$100.</p>
       <p>Apply online at the official website, <a href="https://visa.immigration.go.tz" target="_blank" rel="noopener noreferrer">visa.immigration.go.tz</a>. Give yourself a few weeks, just in case. Watch out for lookalike websites that add extra fees. Your money is much happier buying fresh mango juice.</p>
 
       <h3>Buy the Right Visitor Insurance</h3>
@@ -185,7 +185,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Yellow fever rules can sound confusing. You may need a certificate if you arrive from a country with transmission risk. This also applies to some airport layovers of 12 hours or more in those countries. Check your whole route, including that sneaky stopover. Zanzibar checks can matter when you travel from the mainland, so ask your clinic.</p>
       <p>You should also ask about routine vaccines, typhoid and hepatitis A. Carry enough of your regular medicines, along with copies of prescriptions.</p>
 
-      <h3>Your Stress-Free Checklist</h3>
+      <h3>Your Stress Free Checklist</h3>
       <p>Before you zip your suitcase, make sure you have:</p>
       <ul>
         <li>A valid passport with a blank page</li>
@@ -200,14 +200,14 @@ export const BLOG_POSTS: BlogPost[] = [
     `,
     cta: {
       eyebrow: "Ready to split your days?",
-      title: "Build your own bush-to-beach itinerary.",
-      description: "Tell us how many nights you have—7, 10, or 14—and whether you’re drawn to the Serengeti’s northern plains or the quiet wilds of the south. We’ll pair your safari with the right Zanzibar finale and handle every transfer in between.",
+      title: "Build your own bush to beach itinerary.",
+      description: "Tell us how many nights you have, 7, 10, or 14, and whether you’re drawn to the Serengeti’s northern plains or the quiet wilds of the south. We’ll pair your safari with the right Zanzibar finale and handle every transfer in between.",
       buttonLabel: "Plan my safari & Zanzibar trip",
       buttonHref: "/plan"
     },
     socialCaptions: [
       "Dreaming of lions at breakfast and ocean waves by the weekend? Read our complete guide to planning the perfect Tanzania safari and Zanzibar trip.",
-      "Northern vs Southern safari circuits, how many days to split between bush and beach, plus 2026 visa & visitor insurance rules — all in one guide."
+      "Northern vs Southern safari circuits, how many days to split between bush and beach, plus 2026 visa & visitor insurance rules, all in one guide."
     ]
   },
   {
@@ -219,23 +219,23 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: "Packing for a Tanzania safari and Zanzibar trip? Find tips on bush flight baggage limits, safari layers, Stone Town dress codes, plastic bag rules and tides.",
     image: "/blog/zanzibar-sunset-beach.webp",
     slug: "packing-for-tanzania-safari-and-zanzibar",
-    metaTitle: "Packing for a Tanzania Safari and Zanzibar: Baggage, Layers & Rules – Tanzania Unwrapped",
+    metaTitle: "Packing for a Tanzania Safari and Zanzibar: Baggage, Layers & Rules | Tanzania Unwrapped",
     metaDescription: "Packing for a Tanzania safari and Zanzibar trip? Find tips on bush flight baggage limits, safari layers, Stone Town dress codes, plastic bag rules and tides.",
     keywords: "Tanzania safari packing list, Zanzibar dress code, bush flight luggage limit Tanzania, Tanzania plastic bag ban, Coastal Aviation baggage, Auric Air baggage",
     content: `
       <h2>Soft Bags and Luggage Limits on Bush Flights</h2>
       <p>As you are packing for your Tanzania safari and Zanzibar then meet your new travel buddy: the soft, squishy duffel bag. It may not look glamorous, but it’s a safari superstar. Your giant hard suitcase, sadly, may need to sit this one out.</p>
-      <p>Bush flights are a fun part of a Tanzania safari and Zanzibar holiday. You hop aboard a small plane and watch the landscape unfold below. You might even spot animals near the airstrip. Before take-off, though, your luggage has to pass the test.</p>
+      <p>Bush flights are a fun part of a Tanzania safari and Zanzibar holiday. You hop aboard a small plane and watch the landscape unfold below. You might even spot animals near the airstrip. Before take off, though, your luggage has to pass the test.</p>
 
       <h3>Why Soft Bags Win</h3>
       <p>Small planes have small luggage holds and narrow doors. A soft bag can bend and squeeze into spaces where a rigid case can’t. Think yoga instructor versus refrigerator.</p>
       <p>Some airlines require soft bags, while others strongly recommend them. Rules vary, so don’t gamble on your favourite suitcase. A duffel without wheels or a stiff frame is your safest bet.</p>
-      <p>Choose one with strong zips and comfy handles. A water-resistant fabric is handy when dust or drizzle appears. You don’t need anything fancy. Your socks won’t know the difference.</p>
+      <p>Choose one with strong zips and comfy handles. A water resistant fabric is handy when dust or drizzle appears. You don’t need anything fancy. Your socks won’t know the difference.</p>
 
       <h3>How Much Can You Bring?</h3>
       <figure>
         <img src="/blog/bush-flight-plane.webp" alt="Regional turboprop aircraft parked on the tarmac in Tanzania" class="mx-auto max-h-[560px] w-auto object-cover" />
-        <figcaption>Regional and bush flights across Tanzania have strict luggage weight and bag-shape limits.</figcaption>
+        <figcaption>Regional and bush flights across Tanzania have strict luggage weight and bag shape limits.</figcaption>
       </figure>
       <p>Here’s where you need to pay attention. Limits on the small planes usually fall between 15 and 20 kg.</p>
       <p>For example, Coastal Aviation allows 15 kg, including your hand luggage. Meanwhile, Auric Air allows 20 kg, also including hand luggage.</p>
@@ -243,7 +243,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Your international ticket may allow much more. Unfortunately, your bush pilot isn’t bound by it. Pack for the strictest limit on your whole route. Then you won’t face a suitcase shuffle halfway through your holiday.</p>
 
       <h3>Pack Light, Smile More</h3>
-      <p>Start with clothes you can wear more than once. A few breathable tops, comfortable trousers and a warm layer go a long way. Add swimwear and light cover-ups for Zanzibar.</p>
+      <p>Start with clothes you can wear more than once. A few breathable tops, comfortable trousers and a warm layer go a long way. Add swimwear and light cover ups for Zanzibar.</p>
       <p>Ask your lodges whether they offer laundry. If they do, you can leave half your wardrobe at home. Check for any items they can’t wash.</p>
       <p>Shoes are sneaky luggage hogs. Wear your bulkiest comfortable pair on travel days. Pack sandals for the beach and skip the “maybe” shoes. You know the ones.</p>
       <p>Decant toiletries into small containers. Do you really need a bottle of shampoo big enough for an elephant?</p>
@@ -268,7 +268,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Early starts can feel properly chilly, especially in the highlands and during the cooler months. By lunchtime, you may be peeling off clothes like an enthusiastic onion. The secret is simple: dress in layers.</p>
 
       <h3>Build Your Safari Onion</h3>
-      <p>Start with a breathable T-shirt or light long-sleeved shirt. It should feel comfortable when the day warms up. Loose fabrics that dry quickly are your friends.</p>
+      <p>Start with a breathable T shirt or light long sleeved shirt. It should feel comfortable when the day warms up. Loose fabrics that dry quickly are your friends.</p>
       <p>Add a warm fleece or sweater on top. It’s cosy, easy to remove and great for sleepy morning drives. Then pack a light jacket that blocks wind and drizzle.</p>
       <p>Why the wind protection? A moving safari vehicle can create a surprisingly brisk breeze. Your heroic “I’m never cold” speech may end quickly.</p>
       <p>For your legs, choose light, comfortable trousers. Convertible pairs can be useful, but they aren’t essential. Jeans can work for cool drives, though they feel warm later and dry slowly.</p>
@@ -295,9 +295,9 @@ export const BLOG_POSTS: BlogPost[] = [
       <p><a href="/destinations/zanzibar">Zanzibar</a> brings warm sea air and a different style challenge. Your thick safari fleece can finally enjoy retirement.</p>
       <p>Pack airy shirts, loose dresses, shorts and swimwear. Brighter colours are welcome around the beach. Go ahead and unleash that cheerful shirt.</p>
       <p>When you visit Stone Town or local villages, dress modestly. Cover your shoulders and knees, whoever you are. A light scarf or wrap can help, but check that it gives enough coverage. Keep swimwear for the beach or pool.</p>
-      <p>Evenings may bring breezes and mosquitoes. A light long-sleeved top and trousers are useful for both. Add repellent for better protection.</p>
+      <p>Evenings may bring breezes and mosquitoes. A light long sleeved top and trousers are useful for both. Add repellent for better protection.</p>
 
-      <h3>Your Mix-and-Match Packing Plan</h3>
+      <h3>Your Mix and Match Packing Plan</h3>
       <p>For a week or more, try three or four tops and two pairs of trousers. Add one fleece, one light jacket and comfortable sleepwear.</p>
       <p>Pack enough underwear and socks, or arrange laundry along the way. Include two swimming outfits and a few relaxed beach pieces.</p>
       <p>Before buying anything new, check your own wardrobe. That old hiking shirt may be ready for adventure. Practical beats fancy when you’re watching elephants.</p>
@@ -313,14 +313,14 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Zanzibar is home to a mostly Muslim community, and modest clothing is part of everyday respect. You’re visiting places where people work, pray, shop and raise their families.</p>
       <p>Think of it like visiting someone’s home. You’d probably avoid marching through the kitchen in dripping swimwear.</p>
       <p>A simple rule is to cover your shoulders, chest, midriff and knees. This applies to everyone, not just women. Gentlemen, your shirt needs to come to town too.</p>
-      <p>Beachwear belongs at the beach or pool. Even if you’re only grabbing water, pull on proper clothes first. A sheer cover-up may not do the job.</p>
+      <p>Beachwear belongs at the beach or pool. Even if you’re only grabbing water, pull on proper clothes first. A sheer cover up may not do the job.</p>
 
       <h3>What to Wear in Town: Tanzania Safari and Zanzibar Style</h3>
       <p>You don’t need a whole new wardrobe or a complicated costume. Comfortable, loose pieces work beautifully.</p>
-      <p>Try a short-sleeved shirt with long shorts that cover your knees. Light trousers are another easy choice. You could wear a flowing skirt or a long dress with sleeves.</p>
-      <p>Breathable cotton and linen blends can feel pleasant in the warmth. Choose clothes that don’t cling or turn see-through in bright sunshine.</p>
+      <p>Try a short sleeved shirt with long shorts that cover your knees. Light trousers are another easy choice. You could wear a flowing skirt or a long dress with sleeves.</p>
+      <p>Breathable cotton and linen blends can feel pleasant in the warmth. Choose clothes that don’t cling or turn see through in bright sunshine.</p>
       <p>Carry a large scarf in your daypack. You can use it to cover your shoulders when needed. It also offers shade when the sun gets a little too friendly.</p>
-      <p>Comfortable shoes matter as well. Stone Town’s lanes can be uneven, and shopping takes surprisingly serious footwork. Easy-to-remove sandals are helpful where shoes must come off.</p>
+      <p>Comfortable shoes matter as well. Stone Town’s lanes can be uneven, and shopping takes surprisingly serious footwork. Easy to remove sandals are helpful where shoes must come off.</p>
 
       <h3>Village Manners for Your Tanzania Safari and Zanzibar Adventure</h3>
       <p>Village visits can give you a lovely glimpse of daily island life. Dress modestly from the moment you arrive, even if your beach hotel is nearby.</p>
@@ -343,14 +343,14 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Then off you go! Admire the doors, taste something delicious and let your guide rescue you from the maze. Your outfit is sorted, even if your sense of direction is still on holiday.</p>
 
       <h2>The Plastic Bag Ban and Other Surprises</h2>
-      <p>You’ve packed your sun hat, rolled your socks and feel wonderfully organized. But what’s that crinkling noise in your suitcase? Uh-oh. It’s a plastic bag, and it wasn’t invited.</p>
+      <p>You’ve packed your sun hat, rolled your socks and feel wonderfully organized. But what’s that crinkling noise in your suitcase? Uh oh. It’s a plastic bag, and it wasn’t invited.</p>
       <p>A few local rules and quirks can catch visitors off guard. Meet them now, and they’ll be far less dramatic later.</p>
 
       <h3>Say Goodbye to Plastic Carrier Bags</h3>
       <p>Your Tanzania safari and Zanzibar packing should be free of plastic shopping bags. Tanzania banned their import, sale and use from 1 June 2019. That includes the old bag hiding around your muddy shoes. Officials can confiscate them at the airport and fine you.</p>
       <p><a href="https://zanzibarauthority.com/en/articles/zanzibar-customs-what-you-cannot-bring" target="_blank" rel="noopener noreferrer">Read more here</a></p>
       <p>Use fabric shoe bags, packing cubes or a cotton tote instead. Your laundry will feel terribly sophisticated.</p>
-      <p>What about small zip-top bags for toiletries? Guidance generally says they’re fine if you keep them. Want zero worries? Pack a reusable liquids pouch. Check your airline’s security rules too.</p>
+      <p>What about small zip top bags for toiletries? Guidance generally says they’re fine if you keep them. Want zero worries? Pack a reusable liquids pouch. Check your airline’s security rules too.</p>
 
       <h3>Think Twice About Your Drone</h3>
       <p>You may dream of filming your Tanzania safari and Zanzibar adventure from the sky. Before your drone grows excited, check the paperwork.</p>
@@ -376,7 +376,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>That pretty shell may look like the perfect souvenir. Leave it where you found it. Collecting or exporting shells and coral can cause trouble, besides harming nature.</p>
       <p>Take a photo instead. It weighs nothing and won’t make your suitcase smell like low tide.</p>
 
-      <h3>Your Surprise-Proof Checklist</h3>
+      <h3>Your Surprise Proof Checklist</h3>
       <p>Before you leave, remove plastic carrier bags and check your gadgets. Organize a payment plan, then glance at the tide forecast after arrival.</p>
       <p>Rules can change, so check current official guidance shortly before traveling. Your accommodation or tour provider can help with local questions too.</p>
       <p>The best surprises should be a sleepy lion or a gorgeous island sunset. A confiscated bag doesn’t deserve a place in your holiday stories. Pack smart, stay curious and enjoy the adventure. And yes, check that suitcase one more time. We heard something crinkle.</p>
@@ -399,11 +399,11 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "January 2, 2027",
     readTime: "22 min read",
     title: "Tanzania Safari and Zanzibar for Families: Fun for All Ages",
-    excerpt: "Planning a family Tanzania safari and Zanzibar trip? Get tips on age limits, game-drive games, cultural visits and keeping kids comfy on long drives.",
+    excerpt: "Planning a family Tanzania safari and Zanzibar trip? Get tips on age limits, game drive games, cultural visits and keeping kids comfy on long drives.",
     image: "/blog/family-walking-safari.webp",
     slug: "tanzania-safari-and-zanzibar-for-families",
-    metaTitle: "Tanzania Safari and Zanzibar for Families: Fun for All Ages – Tanzania Unwrapped",
-    metaDescription: "Planning a family Tanzania safari and Zanzibar trip? Get tips on age limits, game-drive games, cultural visits and keeping kids comfy on long drives.",
+    metaTitle: "Tanzania Safari and Zanzibar for Families: Fun for All Ages | Tanzania Unwrapped",
+    metaDescription: "Planning a family Tanzania safari and Zanzibar trip? Get tips on age limits, game drive games, cultural visits and keeping kids comfy on long drives.",
     keywords: "Tanzania family safari, Zanzibar with kids, safari age limits Tanzania, family safari lodges Tanzania, game drive games for kids, cultural visits Tanzania families",
     content: `
       <h2>Age Limits at Lodges and on Activities</h2>
@@ -417,7 +417,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Many lodges happily welcome families. Others set minimum ages, often somewhere between 8 and 12 years old. Their reasons may include safety, room layouts or a quiet atmosphere for adults.</p>
       <p>Always share your children’s exact ages before booking. Include their ages on the travel dates, especially if a birthday is coming. “Nearly 12” sounds convincing at home, but it may not work at camp.</p>
 
-      <h3>Finding a Family-Friendly Safari Lodge</h3>
+      <h3>Finding a Family Friendly Safari Lodge</h3>
       <p>The words “children welcome” are a lovely start. Still, they don’t tell the whole story. Ask what your family can actually do during your stay.</p>
       <p>Is there a family room or connecting tent? Can children eat early? Is babysitting available, and who provides it? Don’t assume every lodge offers these extras.</p>
       <p>Safety deserves a proper chat too. Some camps are unfenced, so animals can wander through. That’s thrilling from your doorway, but your child shouldn’t go greeting a buffalo.</p>
@@ -427,7 +427,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h3>Can Young Children Enjoy Game Drives?</h3>
       <p>Game drives are often the easiest way for families to explore. Your child can watch wildlife from a vehicle alongside you. However, lodge or tour rules may still apply.</p>
       <p>Shared drives might require a higher minimum age. A private vehicle can offer flexibility, though it usually costs more. It also means fewer worries when someone loudly asks for a banana.</p>
-      <p>During your Tanzania safari and Zanzibar planning, ask about drive length. Five hours of zebra spotting can feel magical to you. Your four-year-old may finish with zebras after 20 minutes.</p>
+      <p>During your Tanzania safari and Zanzibar planning, ask about drive length. Five hours of zebra spotting can feel magical to you. Your four year old may finish with zebras after 20 minutes.</p>
       <p>Shorter outings, snack breaks and afternoon naps can work wonders. Ask whether your vehicle can fit the correct child seat. Never assume one will be waiting.</p>
 
       <h3>Walking and Canoeing: Extra Rules for Big Adventures</h3>
@@ -439,7 +439,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Limits commonly begin around 12, but can reach 16. The park and operator matter, so confirm the rule for your chosen walk.</p>
       <p>Some short nature walks near a lodge follow different policies. Don’t treat “nature walk” and “walking safari” as the same thing.</p>
       <p>Canoeing also needs a separate check. Some operators generally set the limit at seven years or older. Water levels, swimming ability and wildlife conditions can affect what’s available.</p>
-      <p>Ask whether child-sized life jackets are provided. A giant adult vest that covers your child’s nose won’t do.</p>
+      <p>Ask whether child sized life jackets are provided. A giant adult vest that covers your child’s nose won’t do.</p>
 
       <h3>Balloon Flights Above the Serengeti</h3>
       <p>A balloon ride can sound like a storybook come to life. The minimum age is usually six, but your operator may also require a certain height.</p>
@@ -471,11 +471,11 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Plan at least one activity your whole family can enjoy together. It could be a game drive, cultural cooking session or beach walk.</p>
       <p>If your child misses an age limit, don’t treat it as a holiday disaster. There’s always another way to create a happy memory. A dung beetle may steal the show from the lions. Nobody books that performance, but your child might talk about it for months.</p>
 
-      <h2>Game-Drive Bingo and Junior Tracker Games</h2>
+      <h2>Game Drive Bingo and Junior Tracker Games</h2>
       <p>“Are we there yet?” sounds funny when you’re already in a national park. Your child may disagree. Especially when the lions are napping and the snacks have vanished.</p>
       <p>Good news! You don’t need magic powers to keep little explorers busy. You just need a few simple games and a sense of fun.</p>
-      <p>Game-drive bingo turns waiting into an adventure. Junior tracker games help your children notice clues they might otherwise miss. Suddenly, a muddy footprint becomes breaking news.</p>
-      <p>You may even get hooked yourself. Try not to celebrate too loudly when you beat a seven-year-old.</p>
+      <p>Game drive bingo turns waiting into an adventure. Junior tracker games help your children notice clues they might otherwise miss. Suddenly, a muddy footprint becomes breaking news.</p>
+      <p>You may even get hooked yourself. Try not to celebrate too loudly when you beat a seven year old.</p>
 
       <h3>Why Play on a Tanzania Safari and Zanzibar Holiday?</h3>
       <p>Wildlife doesn’t perform on command. One minute brings giraffes, elephants and zebras. The next brings a very interesting bush with absolutely nothing behind it.</p>
@@ -522,7 +522,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h3>Continue the Games on Zanzibar Beaches</h3>
       <p>Your family’s tracker skills don’t need to retire at the coast. Your Tanzania safari and Zanzibar fun can continue with a beach treasure hunt.</p>
       <p>Look for five shades of blue, a boat, a bird or a crab’s sandy tracks. Take photos or draw them. Leave shells, coral and living creatures where you find them.</p>
-      <p>Play near the shore only with adult supervision. Check conditions and tides before setting off. Keep little eyes on the water and grown-up eyes on the children.</p>
+      <p>Play near the shore only with adult supervision. Check conditions and tides before setting off. Keep little eyes on the water and grown up eyes on the children.</p>
       <p>Back at your accommodation, invite everyone to share their favourite sighting. Did the biggest animal win? Perhaps a tiny crab stole the show.</p>
 
       <h3>Keep the Fun Easy and Kind</h3>
@@ -536,13 +536,13 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h2>Cultural Visits That Spark Children’s Curiosity</h2>
       <figure>
-        <img src="/blog/family-cultural-farm-visit.webp" alt="Hands-on local farm and cultural visit in Tanzania" class="mx-auto max-h-[560px] w-auto object-cover" />
-        <figcaption>Hands-on farm and cultural visits let curious travellers connect with everyday Tanzanian life.</figcaption>
+        <img src="/blog/family-cultural-farm-visit.webp" alt="Hands on local farm and cultural visit in Tanzania" class="mx-auto max-h-[560px] w-auto object-cover" />
+        <figcaption>Hands on farm and cultural visits let curious travellers connect with everyday Tanzanian life.</figcaption>
       </figure>
       <p>“Why?” It’s a tiny word that can keep you busy all holiday. Why is that door so huge? Why does this spice smell like cake? Why can’t we take the goat home?</p>
       <p>Cultural visits give your children lots of wonderful things to wonder about. They can meet people, try new skills and discover how daily life works.</p>
       <p><a href="/packages/oluway-farms-day-trip">you can explore various different culture experience and skills we offer here</a></p>
-      <p>You don’t need to turn your holiday into a school trip. Nobody wants a surprise exam beside the beach. A few well-chosen outings can feel like real-life treasure hunts.</p>
+      <p>You don’t need to turn your holiday into a school trip. Nobody wants a surprise exam beside the beach. A few well chosen outings can feel like real life treasure hunts.</p>
 
       <h3>Why Culture Belongs on Your Tanzania Safari and Zanzibar Holiday</h3>
       <p>Animals may grab the spotlight, but people bring a place to life. A Tanzania safari and Zanzibar holiday can introduce your family to many different communities and traditions.</p>
@@ -568,7 +568,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h3>Explore Stone Town Like Little Detectives</h3>
       <p>Stone Town can turn a short walk into a giant mystery. Your Tanzania safari and Zanzibar explorers can look for patterns, carved doors and colourful market goods.</p>
       <p>Play “find a different door.” Can you spot flowers, chains or large metal studs? Ask your guide what some designs may mean.</p>
-      <p>At the Old Fort, children can imagine the people who passed through. Share the history in small, friendly pieces. Too many dates may cause an urgent ice-cream discussion.</p>
+      <p>At the Old Fort, children can imagine the people who passed through. Share the history in small, friendly pieces. Too many dates may cause an urgent ice cream discussion.</p>
       <p>You’ll also find difficult history, including Zanzibar’s role in the slave trade. Check the content before visiting memorial sites with children. Choose a guide who can explain it honestly and gently.</p>
       <p>Let your child ask questions and take breaks. Keep hands together in busy lanes, and agree on a meeting point. Early outings can be more comfortable than walking in the midday heat.</p>
 
@@ -613,29 +613,29 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>You may prefer to bring your own. Check airline rules and make sure it will work in each vehicle. Include road transfers between airports and hotels in your plan.</p>
       <p>Keep children properly restrained while the vehicle moves. Standing up for a better view must wait until the guide says it’s safe. Even then, they’ll need close adult supervision.</p>
       <p>A small cushion can support a sleepy head, but don’t place padding under or behind a child seat. It can affect how the seat works.</p>
-      <p>Dress your child in soft layers that don’t pinch. Remove bulky jackets before fastening a car-seat harness. You can place the warm layer over them afterward.</p>
+      <p>Dress your child in soft layers that don’t pinch. Remove bulky jackets before fastening a car seat harness. You can place the warm layer over them afterward.</p>
 
       <h3>Handle Heat and Dust on Your Tanzania Safari and Zanzibar Adventure</h3>
       <p>Morning may begin with a chilly nose and end with a warm, sticky neck. Easy layers help your child adjust without a wardrobe emergency.</p>
-      <p>Pack breathable clothing, a sun hat and child-friendly sunscreen. Apply sunscreen before setting off and refresh it as directed. A pop-up roof can let in plenty of sunshine.</p>
+      <p>Pack breathable clothing, a sun hat and child friendly sunscreen. Apply sunscreen before setting off and refresh it as directed. A pop up roof can let in plenty of sunshine.</p>
       <p>Dust may sneak into eyes and noses. A soft scarf can help older children, while adults supervise. Don’t cover a sleeping child’s face, and avoid loose scarves near young children.</p>
       <p>During a Tanzania safari and Zanzibar drive, check how your child feels. Don’t wait until they sound like a tiny storm cloud. Offer water often and watch for signs of overheating.</p>
       <p>Ask whether the vehicle has air conditioning, and when it’s used. Some safari days involve open windows or roof hatches. Keep shade in mind when choosing where your child sits.</p>
       <p>If your child feels unusually sleepy, unwell or confused, tell an adult guide immediately. Seek medical help when symptoms are concerning.</p>
 
       <h3>Snacks and Toilet Stops for Tanzania Safari and Zanzibar Explorers</h3>
-      <p>Never underestimate the power of a well-timed snack. It can turn “I’m done!” into “What’s that giraffe eating?”</p>
+      <p>Never underestimate the power of a well timed snack. It can turn “I’m done!” into “What’s that giraffe eating?”</p>
       <p>For your Tanzania safari and Zanzibar travels, pack familiar options that won’t melt easily. Crackers, dry cereal or a safe local fruit you can peel may work.</p>
       <p>Keep allergies in mind, and ask guides before opening food in wildlife areas. Avoid leaving snacks or rubbish where animals can reach them.</p>
       <p>Small, plain bites can feel better than a giant greasy meal before a bumpy road. Have children sit properly while eating. Take extra care with choking hazards.</p>
       <p>Carry safe drinking water in a refillable bottle. Please don’t reduce drinks just to avoid toilet stops. Children need to stay hydrated.</p>
       <p>Ask your guide where the next toilet is before leaving. Encourage everyone to try, even the child insisting they “never need to go.”</p>
-      <p>You can’t simply step out anywhere in a park. Bring tissues, hand sanitizer and a spare set of clothes. A small wet-bag can save your day.</p>
+      <p>You can’t simply step out anywhere in a park. Bring tissues, hand sanitizer and a spare set of clothes. A small wet bag can save your day.</p>
 
       <h3>Beat Car Sickness on Tanzania Safari and Zanzibar Roads</h3>
       <p>Bumpy journeys can upset little tummies. If your child often gets car sick, discuss remedies with a doctor or pharmacist before traveling.</p>
-      <p>For your Tanzania safari and Zanzibar holiday, pack any recommended medicine in your hand luggage. Use only an age-appropriate product and follow professional advice.</p>
-      <p>Encourage your child to look toward the horizon. Fresh air may help too. Screens, books and close-up games can make some children feel worse.</p>
+      <p>For your Tanzania safari and Zanzibar holiday, pack any recommended medicine in your hand luggage. Use only an age appropriate product and follow professional advice.</p>
+      <p>Encourage your child to look toward the horizon. Fresh air may help too. Screens, books and close up games can make some children feel worse.</p>
       <p>Choose a steadier seat when possible, often closer to the front. Keep any required child restraint properly installed.</p>
       <p>Keep sick bags, wipes and a clean top within easy reach. Nobody wants to dig beneath six bags during a tummy emergency.</p>
       <p>Tell your guide early. A short, safe pause may help. Your child’s comfort matters more than rushing to the next sighting.</p>
@@ -644,7 +644,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Wildlife provides amazing entertainment, although it sometimes takes a lunch break. Have a few quiet choices ready for slow stretches?</p>
       <p>Try audio stories, animal riddles or a family guessing game. Take turns inventing a story about a very fussy warthog. Your adult voices are strongly encouraged.</p>
       <p>Older children may enjoy drawing or recording favourite moments. Soft toys can comfort younger travellers. Keep items secure during bumpy driving.</p>
-      <p>Download music or shows before leaving, and bring child-friendly headphones with safe volume limits. A short screen break can be useful when it suits your child.</p>
+      <p>Download music or shows before leaving, and bring child friendly headphones with safe volume limits. A short screen break can be useful when it suits your child.</p>
       <p>Remember that quiet time isn’t wasted time. Looking out, daydreaming and napping can be lovely parts of travel.</p>
 
       <h3>End the Day with a Reset</h3>
@@ -656,13 +656,13 @@ export const BLOG_POSTS: BlogPost[] = [
     `,
     cta: {
       eyebrow: "Planning a family adventure?",
-      title: "Kid-friendly lodges, private 4x4s & pacing built for every age.",
-      description: "Tell us your children’s exact ages and favorite interests—from Serengeti game drives and Oluway Farms visits to calm Zanzibar beaches—and our Arusha team will craft a private family itinerary with zero age-limit surprises.",
+      title: "Kid friendly lodges, private 4x4s & pacing built for every age.",
+      description: "Tell us your children’s exact ages and favorite interests, from Serengeti game drives and Oluway Farms visits to calm Zanzibar beaches, and our Arusha team will craft a private family itinerary with zero age limit surprises.",
       buttonLabel: "Plan our family safari",
       buttonHref: "/plan"
     },
     socialCaptions: [
-      "Planning a family Tanzania safari and Zanzibar trip? From lodge age limits and game-drive bingo to Stone Town detective walks and comfy long drives, read our complete family guide.",
+      "Planning a family Tanzania safari and Zanzibar trip? From lodge age limits and game drive bingo to Stone Town detective walks and comfy long drives, read our complete family guide.",
       "Safari fun for all ages! Discover our practical guide to traveling across Tanzania and Zanzibar with kids."
     ]
   }

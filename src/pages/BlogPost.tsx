@@ -275,13 +275,13 @@ const BlogPost = () => {
               {/* Curated Article CTA */}
               <div className="mt-16 rounded-2xl border border-border bg-card p-8 md:p-10 shadow-card">
                 <span className="inline-block text-[11px] font-bold uppercase tracking-[0.22em] text-accent mb-3">
-                  {post.cta?.eyebrow ?? "Tailor-made in Tanzania"}
+                  {post.cta?.eyebrow ?? "Tailor made in Tanzania"}
                 </span>
                 <h3 className="font-display font-bold text-2xl md:text-3xl text-foreground leading-tight">
                   {post.cta?.title ?? "Turn this guide into your own itinerary."}
                 </h3>
                 <p className="mt-3 text-base text-muted-foreground leading-relaxed max-w-2xl">
-                  {post.cta?.description ?? "Share your dates, pace, and wish list—our local team in Arusha will craft a private Tanzania journey built around you."}
+                  {post.cta?.description ?? "Share your dates, pace, and wish list, and our local team in Arusha will craft a private Tanzania journey built around you."}
                 </p>
                 <Link
                   to={post.cta?.buttonHref ?? "/plan"}
